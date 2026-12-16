@@ -1,0 +1,6 @@
+step,rows
+standardise department,3
+salary to number - failed,1
+remove duplicate emp_id,1
+fill blank department,1
+flag missing joined_on,2

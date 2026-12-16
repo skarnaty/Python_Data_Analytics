@@ -1,0 +1,731 @@
+date,branch,category,amount
+01-11-2025,North,Grocery,15365
+01-11-2025,South,Snacks,14007
+02-11-2025,North,Grocery,13193
+02-11-2025,South,Snacks,14581
+03-11-2025,North,Snacks,14042
+03-11-2025,South,Snacks,8342
+04-11-2025,North,SNACKS,11949
+04-11-2025,South,Dairy,11473
+05-11-2025,North,Snacks,14227
+05-11-2025,South,Snacks,9578
+31-02-2026,North,Dairy,12875
+06-11-2025,South,grocery ,8090
+07-11-2025,North,SNACKS,13264
+07-11-2025,South,SNACKS,10812
+08-11-2025,North,Snacks,18715
+08-11-2025,South,grocery ,14176
+09-11-2025,North,Snacks,13826
+09-11-2025,South,Snacks,12087
+10-11-2025,North,Dairy,10858
+10-11-2025,South,Grocery,10518
+11-11-2025,North,SNACKS,14956
+11-11-2025,South,Snacks,9117
+12-11-2025,North,SNACKS,12447
+12-11-2025,South,grocery ,8583
+13-11-2025,North,Dairy,12478
+13-11-2025,South,Grocery,8729
+14-11-2025,North,Dairy,12283
+14-11-2025,South,Snacks,11104
+15-11-2025,North,Snacks,14568
+15-11-2025,South,Snacks,13878
+16-11-2025,North,Dairy,15041
+16-11-2025,South,SNACKS,11213
+17-11-2025,North,grocery ,10784
+17-11-2025,South,Snacks,8624
+18-11-2025,North,SNACKS,14046
+18-11-2025,South,Grocery,10446
+19-11-2025,North,Dairy,14015
+19-11-2025,South,Snacks,9639
+20-11-2025,North,Dairy,10785
+20-11-2025,South,Dairy,8289
+21-11-2025,North,Dairy,12454
+21-11-2025,South,Snacks,10056
+22-11-2025,North,Grocery,16599
+22-11-2025,South,Snacks,12513
+23-11-2025,North,Grocery,14515
+23-11-2025,South,Dairy,9951
+24-11-2025,North,grocery ,11162
+24-11-2025,South,Dairy,9441
+25-11-2025,North,SNACKS,11259
+25-11-2025,South,SNACKS,8069
+26-11-2025,North,SNACKS,200000
+26-11-2025,South,grocery ,10435
+27-11-2025,North,Grocery,14031
+27-11-2025,South,Dairy,10444
+28-11-2025,North,Dairy,14183
+28-11-2025,South,Dairy,8495
+29-11-2025,North,grocery ,13167
+29-11-2025,South,Grocery,13340
+30-11-2025,North,Snacks,13616
+30-11-2025,South,Dairy,12255
+01-12-2025,North,SNACKS,9707
+01-12-2025,South,Grocery,6849
+02-12-2025,North,Grocery,8285
+02-12-2025,South,grocery ,7365
+03-12-2025,North,Snacks,7516
+03-12-2025,South,grocery ,5930
+04-12-2025,North,grocery ,10471
+04-12-2025,South,SNACKS,7559
+05-12-2025,North,Dairy,10689
+05-12-2025,South,grocery ,7781
+06-12-2025,North,grocery ,11022
+06-12-2025,South,Snacks,7953
+07-12-2025,North,Grocery,13062
+07-12-2025,South,Grocery,8595
+08-12-2025,North,Snacks,8301
+08-12-2025,South,grocery ,7222
+09-12-2025,North,Dairy,10284
+09-12-2025,South,Grocery,7724
+10-12-2025,North,Dairy,8756
+10-12-2025,South,Snacks,7356
+11-12-2025,North,Grocery,9539
+11-12-2025,South,Dairy,5836
+12-12-2025,North,Snacks,7350
+12-12-2025,South,Dairy,6983
+13-12-2025,North,Grocery,9650
+13-12-2025,South,grocery ,7362
+14-12-2025,North,Grocery,9768
+14-12-2025,South,Dairy,10238
+15-12-2025,North,SNACKS,8449
+15-12-2025,South,Dairy,7255
+16-12-2025,North,grocery ,10651
+16-12-2025,South,Grocery,6950
+17-12-2025,North,Dairy,7498
+17-12-2025,South,Snacks,6963
+18-12-2025,North,Snacks,10576
+18-12-2025,South,Dairy,7201
+19-12-2025,North,Dairy,8161
+19-12-2025,South,Dairy,6528
+20-12-2025,North,Dairy,10975
+20-12-2025,South,Dairy,7076
+21-12-2025,North,grocery ,13033
+21-12-2025,South,SNACKS,7491
+22-12-2025,North,grocery ,7591
+22-12-2025,South,Dairy,7482
+23-12-2025,North,Grocery,9574
+23-12-2025,South,grocery ,7636
+24-12-2025,North,SNACKS,7588
+24-12-2025,South,Snacks,8165
+25-12-2025,North,SNACKS,7335
+25-12-2025,South,grocery ,7154
+26-12-2025,North,Dairy,10187
+26-12-2025,South,grocery ,7863
+27-12-2025,North,SNACKS,13288
+27-12-2025,South,grocery ,8018
+28-12-2025,North,Snacks,10152
+28-12-2025,South,Dairy,10276
+29-12-2025,North,Grocery,7362
+29-12-2025,South,Grocery,6818
+30-12-2025,North,SNACKS,10410
+30-12-2025,South,SNACKS,7696
+31-12-2025,North,SNACKS,10416
+31-12-2025,South,SNACKS,7053
+01-01-2026,North,Dairy,9979
+01-01-2026,South,grocery ,7453
+02-01-2026,North,Dairy,7540
+02-01-2026,South,grocery ,7691
+03-01-2026,North,grocery ,13216
+03-01-2026,South,grocery ,7843
+04-01-2026,North,Grocery,12740
+04-01-2026,South,Grocery,7536
+05-01-2026,North,Snacks,9358
+05-01-2026,South,Grocery,8049
+06-01-2026,North,Grocery,8317
+06-01-2026,South,Grocery,7777
+07-01-2026,North,grocery ,9003
+07-01-2026,South,SNACKS,6003
+08-01-2026,North,SNACKS,8027
+08-01-2026,South,Grocery,5969
+09-01-2026,North,Grocery,7639
+09-01-2026,South,Snacks,7018
+10-01-2026,North,SNACKS,11615
+10-01-2026,South,Snacks,7699
+11-01-2026,North,SNACKS,12219
+11-01-2026,South,SNACKS,9586
+12-01-2026,North,SNACKS,7646
+12-01-2026,South,Grocery,8197
+13-01-2026,North,Grocery,8283
+13-01-2026,South,grocery ,6968
+14-01-2026,North,Dairy,10640
+14-01-2026,South,Snacks,6402
+15-01-2026,North,SNACKS,7289
+15-01-2026,South,SNACKS,7155
+16-01-2026,North,Grocery,7581
+16-01-2026,South,Snacks,5993
+17-01-2026,North,Snacks,13348
+17-01-2026,South,Dairy,9086
+18-01-2026,North,Grocery,12620
+18-01-2026,South,SNACKS,8636
+19-01-2026,North,Snacks,7264
+19-01-2026,South,Snacks,5906
+20-01-2026,North,grocery ,10069
+20-01-2026,South,SNACKS,6251
+21-01-2026,North,grocery ,9382
+21-01-2026,South,Dairy,8030
+22-01-2026,North,Snacks,8685
+22-01-2026,South,Snacks,6648
+23-01-2026,North,SNACKS,9547
+23-01-2026,South,Dairy,8029
+24-01-2026,North,grocery ,10115
+24-01-2026,South,Dairy,7828
+25-01-2026,North,SNACKS,12675
+25-01-2026,South,Snacks,7368
+26-01-2026,North,SNACKS,9340
+26-01-2026,South,Grocery,6009
+27-01-2026,North,Grocery,8317
+27-01-2026,South,SNACKS,6003
+28-01-2026,North,SNACKS,7796
+28-01-2026,South,SNACKS,6397
+29-01-2026,North,Dairy,7616
+29-01-2026,South,Grocery,5659
+30-01-2026,North,Snacks,7829
+30-01-2026,South,Grocery,5749
+31-01-2026,North,Dairy,12063
+31-01-2026,South,Dairy,8378
+01-02-2026,North,SNACKS,11270
+01-02-2026,South,grocery ,10063
+02-02-2026,North,Snacks,7357
+02-02-2026,South,SNACKS,6108
+03-02-2026,North,SNACKS,8098
+03-02-2026,South,grocery ,7199
+04-02-2026,North,SNACKS,7377
+04-02-2026,South,Dairy,6646
+05-02-2026,North,SNACKS,7566
+05-02-2026,South,Dairy,7934
+06-02-2026,North,Grocery,10529
+06-02-2026,South,Grocery,5878
+07-02-2026,North,SNACKS,13062
+07-02-2026,South,SNACKS,10428
+08-02-2026,North,grocery ,12508
+08-02-2026,South,SNACKS,9249
+2026/13/01,North,Snacks,7684
+09-02-2026,South,Snacks,7101
+10-02-2026,North,grocery ,10287
+10-02-2026,South,Dairy,6896
+11-02-2026,North,Snacks,9502
+11-02-2026,South,grocery ,6346
+12-02-2026,North,Grocery,8920
+12-02-2026,South,Grocery,6767
+13-02-2026,North,Snacks,8523
+13-02-2026,South,grocery ,6626
+14-02-2026,North,Snacks,10708
+14-02-2026,South,grocery ,9400
+15-02-2026,North,grocery ,13270
+15-02-2026,South,grocery ,10207
+16-02-2026,North,SNACKS,8382
+16-02-2026,South,Dairy,7099
+17-02-2026,North,SNACKS,9549
+17-02-2026,South,SNACKS,7852
+18-02-2026,North,Dairy,9479
+18-02-2026,South,Dairy,6407
+19-02-2026,North,Grocery,7929
+19-02-2026,South,Snacks,7545
+20-02-2026,North,Dairy,7676
+20-02-2026,South,SNACKS,7320
+21-02-2026,North,Snacks,12266
+21-02-2026,South,Grocery,7296
+22-02-2026,North,Dairy,9618
+22-02-2026,South,SNACKS,10356
+23-02-2026,North,Grocery,9337
+23-02-2026,South,SNACKS,7791
+24-02-2026,North,SNACKS,10606
+24-02-2026,South,Snacks,6309
+25-02-2026,North,Snacks,7542
+25-02-2026,South,Dairy,7325
+26-02-2026,North,Grocery,9234
+26-02-2026,South,Grocery,7203
+27-02-2026,North,Dairy,9081
+27-02-2026,South,Dairy,7739
+28-02-2026,North,SNACKS,11215
+28-02-2026,South,Snacks,9099
+01-03-2026,North,Grocery,9539
+01-03-2026,South,SNACKS,7410
+02-03-2026,North,Snacks,9568
+02-03-2026,South,Grocery,6772
+03-03-2026,North,SNACKS,9616
+03-03-2026,South,Snacks,6534
+04-03-2026,North,Snacks,9945
+04-03-2026,South,SNACKS,6357
+05-03-2026,North,Snacks,8332
+05-03-2026,South,grocery ,6041
+06-03-2026,North,SNACKS,10570
+06-03-2026,South,Grocery,6826
+07-03-2026,North,Snacks,12284
+07-03-2026,South,grocery ,8935
+08-03-2026,North,SNACKS,12511
+08-03-2026,South,SNACKS,8678
+09-03-2026,North,Grocery,10752
+09-03-2026,South,grocery ,7610
+10-03-2026,North,SNACKS,7627
+10-03-2026,South,SNACKS,7981
+11-03-2026,North,SNACKS,7639
+11-03-2026,South,Snacks,7247
+12-03-2026,North,Grocery,7244
+12-03-2026,South,Snacks,6872
+13-03-2026,North,Snacks,8263
+13-03-2026,South,SNACKS,6884
+14-03-2026,North,grocery ,10359
+14-03-2026,South,Dairy,10215
+15-03-2026,North,Snacks,9498
+15-03-2026,South,Snacks,10490
+16-03-2026,North,Grocery,8222
+16-03-2026,South,SNACKS,7943
+17-03-2026,North,Grocery,10797
+17-03-2026,South,Grocery,7464
+18-03-2026,North,Grocery,7526
+18-03-2026,South,Snacks,8112
+19-03-2026,North,SNACKS,8067
+19-03-2026,South,Grocery,6000
+20-03-2026,North,SNACKS,7914
+20-03-2026,South,Snacks,8150
+21-03-2026,North,grocery ,9163
+21-03-2026,South,Snacks,7019
+22-03-2026,North,Grocery,11727
+22-03-2026,South,Grocery,9805
+23-03-2026,North,SNACKS,10258
+23-03-2026,South,grocery ,5760
+24-03-2026,North,Snacks,10540
+24-03-2026,South,SNACKS,7762
+25-03-2026,North,SNACKS,10217
+25-03-2026,South,Snacks,5712
+26-03-2026,North,Dairy,7650
+26-03-2026,South,grocery ,7013
+27-03-2026,North,Dairy,9468
+27-03-2026,South,Snacks,7983
+28-03-2026,North,Dairy,12306
+28-03-2026,South,Grocery,7676
+29-03-2026,North,Grocery,12195
+29-03-2026,South,grocery ,10431
+30-03-2026,North,Snacks,7396
+30-03-2026,South,Snacks,7326
+31-03-2026,North,Grocery,10383
+31-03-2026,South,Grocery,7587
+01-04-2026,North,Dairy,7530
+01-04-2026,South,Grocery,6114
+02-04-2026,North,grocery ,8851
+02-04-2026,South,SNACKS,7795
+03-04-2026,North,grocery ,9261
+03-04-2026,South,Snacks,6006
+04-04-2026,North,grocery ,10356
+04-04-2026,South,SNACKS,9023
+05-04-2026,North,Dairy,11922
+05-04-2026,South,Snacks,10292
+06-04-2026,North,Grocery,9030
+06-04-2026,South,Grocery,6731
+07-04-2026,North,SNACKS,7629
+07-04-2026,South,Dairy,5975
+08-04-2026,North,SNACKS,8297
+08-04-2026,South,grocery ,6798
+09-04-2026,North,Snacks,9485
+09-04-2026,South,Snacks,6753
+10-04-2026,North,Grocery,7983
+10-04-2026,South,Dairy,7247
+11-04-2026,North,Snacks,9162
+11-04-2026,South,grocery ,8464
+12-04-2026,North,Dairy,10015
+12-04-2026,South,Dairy,9004
+13-04-2026,North,grocery ,9727
+13-04-2026,South,Dairy,7414
+14-04-2026,North,Dairy,8338
+14-04-2026,South,Snacks,7805
+15-04-2026,North,grocery ,8753
+15-04-2026,South,Dairy,7353
+16-04-2026,North,Dairy,9046
+16-04-2026,South,grocery ,7663
+17-04-2026,North,Dairy,10516
+17-04-2026,South,SNACKS,7010
+18-04-2026,North,Snacks,12599
+18-04-2026,South,Dairy,8101
+19-04-2026,North,Dairy,11224
+19-04-2026,South,SNACKS,7405
+20-04-2026,North,Grocery,10231
+20-04-2026,South,Grocery,5756
+21-04-2026,North,Grocery,8403
+21-04-2026,South,grocery ,6084
+22-04-2026,North,Snacks,9874
+22-04-2026,South,grocery ,5641
+23-04-2026,North,Dairy,10284
+23-04-2026,South,SNACKS,6642
+24-04-2026,North,Snacks,9363
+24-04-2026,South,Grocery,5935
+25-04-2026,North,Dairy,13313
+25-04-2026,South,grocery ,10484
+26-04-2026,North,Dairy,10399
+26-04-2026,South,Snacks,9407
+27-04-2026,North,Grocery,8596
+27-04-2026,South,Snacks,7394
+28-04-2026,North,grocery ,7953
+28-04-2026,South,Grocery,7070
+29-04-2026,North,Dairy,7797
+29-04-2026,South,Grocery,7942
+30-04-2026,North,SNACKS,9201
+30-04-2026,South,SNACKS,7949
+01-05-2026,North,SNACKS,7710
+01-05-2026,South,SNACKS,6855
+02-05-2026,North,SNACKS,9360
+02-05-2026,South,grocery ,9644
+03-05-2026,North,Grocery,11112
+03-05-2026,South,Dairy,7527
+04-05-2026,North,grocery ,10466
+04-05-2026,South,Grocery,5725
+05-05-2026,North,Snacks,8251
+05-05-2026,South,grocery ,6973
+06-05-2026,North,SNACKS,8976
+06-05-2026,South,Dairy,5836
+07-05-2026,North,grocery ,10237
+07-05-2026,South,grocery ,7385
+08-05-2026,North,Dairy,9613
+08-05-2026,South,Snacks,7736
+09-05-2026,North,Snacks,10650
+09-05-2026,South,Grocery,8888
+10-05-2026,North,SNACKS,12800
+10-05-2026,South,grocery ,8689
+11-05-2026,North,Dairy,10267
+11-05-2026,South,Snacks,7013
+12-05-2026,North,Dairy,9314
+12-05-2026,South,SNACKS,7981
+13-05-2026,North,grocery ,8996
+13-05-2026,South,grocery ,7088
+14-05-2026,North,Dairy,8635
+14-05-2026,South,Grocery,8169
+15-05-2026,North,Snacks,7839
+15-05-2026,South,Snacks,6549
+16-05-2026,North,grocery ,9112
+16-05-2026,South,Grocery,10246
+17-05-2026,North,Snacks,10384
+17-05-2026,South,Dairy,9095
+18-05-2026,North,Dairy,8201
+18-05-2026,South,Grocery,7568
+19-05-2026,North,Dairy,10735
+19-05-2026,South,Snacks,7337
+20-05-2026,North,SNACKS,9941
+20-05-2026,South,Dairy,8129
+21-05-2026,North,Dairy,10668
+21-05-2026,South,Snacks,7790
+22-05-2026,North,Dairy,7611
+22-05-2026,South,SNACKS,7651
+23-05-2026,North,SNACKS,11489
+23-05-2026,South,Dairy,9289
+24-05-2026,North,Dairy,13431
+24-05-2026,South,SNACKS,8009
+25-05-2026,North,SNACKS,9900
+25-05-2026,South,Snacks,6570
+26-05-2026,North,Grocery,7347
+26-05-2026,South,Grocery,7777
+27-05-2026,North,SNACKS,10748
+27-05-2026,South,Dairy,6902
+28-05-2026,North,grocery ,8682
+28-05-2026,South,SNACKS,7822
+29-05-2026,North,Snacks,9200
+29-05-2026,South,Grocery,7846
+30-05-2026,North,grocery ,12702
+30-05-2026,South,SNACKS,7129
+31-05-2026,North,Grocery,9219
+31-05-2026,South,grocery ,7382
+01-06-2026,North,SNACKS,9768
+01-06-2026,South,Snacks,7766
+02-06-2026,North,Grocery,9862
+02-06-2026,South,SNACKS,7842
+03-06-2026,North,grocery ,8044
+03-06-2026,South,Grocery,7341
+04-06-2026,North,grocery ,7216
+04-06-2026,South,SNACKS,7041
+05-06-2026,North,grocery ,7307
+05-06-2026,South,Snacks,6724
+06-06-2026,North,Snacks,12022
+06-06-2026,South,SNACKS,7832
+07-06-2026,North,Dairy,10566
+07-06-2026,South,SNACKS,9987
+08-06-2026,North,SNACKS,9325
+08-06-2026,South,grocery ,6711
+09-06-2026,North,Grocery,10392
+09-06-2026,South,grocery ,6125
+10-06-2026,North,Snacks,8431
+10-06-2026,South,Grocery,7609
+11-06-2026,North,Dairy,10795
+11-06-2026,South,SNACKS,6430
+12-06-2026,North,Snacks,7693
+12-06-2026,South,Dairy,7210
+13-06-2026,North,Grocery,12154
+13-06-2026,South,SNACKS,9083
+14-06-2026,North,Grocery,13119
+14-06-2026,South,grocery ,8739
+15-06-2026,North,grocery ,8515
+15-06-2026,South,Grocery,5788
+16-06-2026,North,grocery ,7264
+16-06-2026,South,grocery ,6869
+17-06-2026,North,SNACKS,8436
+17-06-2026,South,Snacks,6777
+18-06-2026,North,SNACKS,9907
+18-06-2026,South,SNACKS,7114
+19-06-2026,North,SNACKS,10429
+19-06-2026,South,grocery ,6258
+20-06-2026,North,Dairy,13091
+20-06-2026,South,grocery ,8853
+21-06-2026,North,SNACKS,11658
+21-06-2026,South,Snacks,9287
+22-06-2026,North,Grocery,8069
+22-06-2026,South,grocery ,6503
+23-06-2026,North,Grocery,10348
+23-06-2026,South,Grocery,6393
+24-06-2026,North,Grocery,10051
+24-06-2026,South,Dairy,7795
+25-06-2026,North,Snacks,8915
+25-06-2026,South,Dairy,8385
+26-06-2026,North,Dairy,10133
+26-06-2026,South,Snacks,8127
+27-06-2026,North,grocery ,9833
+27-06-2026,South,Snacks,8968
+28-06-2026,North,grocery ,11938
+28-06-2026,South,Grocery,10344
+29-06-2026,North,Snacks,8759
+29-06-2026,South,Dairy,5700
+30-06-2026,North,SNACKS,7571
+30-06-2026,South,SNACKS,5715
+01-07-2026,North,Grocery,7436
+01-07-2026,South,grocery ,6874
+02-07-2026,North,grocery ,8325
+02-07-2026,South,Dairy,5743
+03-07-2026,North,SNACKS,8584
+03-07-2026,South,Grocery,5769
+04-07-2026,North,SNACKS,9932
+04-07-2026,South,Snacks,8057
+05-07-2026,North,Dairy,10875
+05-07-2026,South,grocery ,7006
+06-07-2026,North,grocery ,10306
+06-07-2026,South,Grocery,5603
+07-07-2026,North,Grocery,8962
+07-07-2026,South,Dairy,6533
+08-07-2026,North,Dairy,10010
+08-07-2026,South,Dairy,7955
+09-07-2026,North,Dairy,8361
+09-07-2026,South,grocery ,6279
+10-07-2026,North,SNACKS,9660
+10-07-2026,South,Dairy,6239
+11-07-2026,North,Snacks,13187
+11-07-2026,South,grocery ,7170
+12-07-2026,North,Dairy,12202
+12-07-2026,South,Dairy,7527
+13-07-2026,North,Snacks,7698
+13-07-2026,South,Grocery,8173
+14-07-2026,North,Grocery,7878
+14-07-2026,South,Grocery,5688
+15-07-2026,North,Grocery,9433
+15-07-2026,South,Grocery,6277
+16-07-2026,North,Grocery,9325
+16-07-2026,South,Dairy,7978
+17-07-2026,North,Dairy,10272
+17-07-2026,South,Grocery,7334
+18-07-2026,North,Dairy,12478
+18-07-2026,South,Grocery,9994
+19-07-2026,North,grocery ,13135
+19-07-2026,South,grocery ,8591
+20-07-2026,North,SNACKS,10745
+20-07-2026,South,Snacks,6612
+21-07-2026,North,Snacks,8346
+21-07-2026,South,SNACKS,7838
+22-07-2026,North,Grocery,7979
+22-07-2026,South,Snacks,6759
+23-07-2026,North,Snacks,7481
+23-07-2026,South,grocery ,5684
+24-07-2026,North,Snacks,7269
+24-07-2026,South,grocery ,6063
+25-07-2026,North,Snacks,12186
+25-07-2026,South,Snacks,9585
+26-07-2026,North,SNACKS,13005
+26-07-2026,South,grocery ,9078
+27-07-2026,North,grocery ,7717
+27-07-2026,South,Grocery,7541
+28-07-2026,North,Grocery,9026
+28-07-2026,South,Grocery,8377
+29-07-2026,North,grocery ,7260
+29-07-2026,South,Grocery,8381
+30-07-2026,North,Dairy,7657
+30-07-2026,South,Dairy,8112
+31-07-2026,North,Grocery,9130
+31-07-2026,South,SNACKS,7341
+01-08-2026,North,Grocery,9227
+01-08-2026,South,grocery ,9081
+02-08-2026,North,Grocery,11986
+02-08-2026,South,grocery ,9927
+03-08-2026,North,Grocery,9345
+03-08-2026,South,Grocery,6248
+04-08-2026,North,SNACKS,8113
+04-08-2026,South,SNACKS,7310
+05-08-2026,North,Grocery,8626
+05-08-2026,South,Dairy,7497
+06-08-2026,North,Dairy,9241
+06-08-2026,South,Snacks,7724
+07-08-2026,North,Snacks,8709
+07-08-2026,South,SNACKS,7041
+08-08-2026,North,SNACKS,12582
+08-08-2026,South,Grocery,8821
+09-08-2026,North,Dairy,9423
+09-08-2026,South,Dairy,10114
+10-08-2026,North,Snacks,9657
+10-08-2026,South,grocery ,6018
+11-08-2026,North,grocery ,7842
+11-08-2026,South,SNACKS,6159
+12-08-2026,North,SNACKS,10485
+12-08-2026,South,SNACKS,6194
+13-08-2026,North,grocery ,9841
+13-08-2026,South,Dairy,8059
+14-08-2026,North,Snacks,9061
+14-08-2026,South,grocery ,7677
+15-08-2026,North,Snacks,12523
+15-08-2026,South,Snacks,8995
+16-08-2026,North,Dairy,13068
+16-08-2026,South,Grocery,10030
+17-08-2026,North,SNACKS,7560
+17-08-2026,South,Snacks,6172
+18-08-2026,North,Dairy,7283
+18-08-2026,South,Snacks,8342
+19-08-2026,North,SNACKS,9790
+19-08-2026,South,grocery ,8085
+20-08-2026,North,Snacks,8349
+20-08-2026,South,grocery ,7304
+21-08-2026,North,Dairy,8673
+21-08-2026,South,Dairy,7285
+22-08-2026,North,Dairy,11104
+22-08-2026,South,SNACKS,7689
+23-08-2026,North,grocery ,10773
+23-08-2026,South,grocery ,7459
+24-08-2026,North,grocery ,9664
+24-08-2026,South,Grocery,6551
+25-08-2026,North,Grocery,8077
+25-08-2026,South,SNACKS,5877
+26-08-2026,North,Dairy,10372
+26-08-2026,South,Snacks,6379
+27-08-2026,North,Dairy,7869
+27-08-2026,South,grocery ,7062
+28-08-2026,North,Grocery,8134
+28-08-2026,South,Dairy,5726
+29-08-2026,North,Grocery,13317
+29-08-2026,South,Dairy,9284
+30-08-2026,North,Snacks,9498
+30-08-2026,South,Dairy,7884
+31-08-2026,North,Grocery,9953
+31-08-2026,South,grocery ,8055
+01-09-2026,North,Snacks,10744
+01-09-2026,South,SNACKS,8351
+02-09-2026,North,grocery ,7459
+02-09-2026,South,SNACKS,5986
+03-09-2026,North,SNACKS,9190
+03-09-2026,South,grocery ,5872
+04-09-2026,North,SNACKS,9420
+04-09-2026,South,SNACKS,7119
+05-09-2026,North,Dairy,10140
+05-09-2026,South,Grocery,7561
+06-09-2026,North,Grocery,11629
+06-09-2026,South,SNACKS,9573
+07-09-2026,North,Snacks,8537
+07-09-2026,South,grocery ,6734
+08-09-2026,North,Grocery,9980
+08-09-2026,South,Snacks,6179
+09-09-2026,North,Snacks,7634
+09-09-2026,South,SNACKS,8109
+10-09-2026,North,Snacks,8152
+10-09-2026,South,Grocery,7970
+11-09-2026,North,Snacks,8689
+11-09-2026,South,Grocery,6860
+12-09-2026,North,Grocery,12196
+12-09-2026,South,grocery ,9980
+13-09-2026,North,Dairy,10527
+13-09-2026,South,SNACKS,8858
+14-09-2026,North,Snacks,8081
+14-09-2026,South,grocery ,6052
+15-09-2026,North,Grocery,10397
+15-09-2026,South,SNACKS,7777
+16-09-2026,North,grocery ,8966
+16-09-2026,South,Dairy,7083
+17-09-2026,North,grocery ,8764
+17-09-2026,South,Dairy,5969
+18-09-2026,North,grocery ,10628
+18-09-2026,South,Grocery,6950
+19-09-2026,North,SNACKS,9736
+19-09-2026,South,SNACKS,8940
+20-09-2026,North,SNACKS,10139
+20-09-2026,South,grocery ,7105
+21-09-2026,North,grocery ,10501
+21-09-2026,South,Grocery,6500
+22-09-2026,North,SNACKS,8874
+22-09-2026,South,Snacks,6721
+23-09-2026,North,Dairy,7874
+23-09-2026,South,Dairy,8368
+24-09-2026,North,Grocery,9870
+24-09-2026,South,SNACKS,6913
+25-09-2026,North,SNACKS,10514
+25-09-2026,South,Grocery,6556
+26-09-2026,North,Dairy,10541
+26-09-2026,South,Grocery,9781
+27-09-2026,North,Snacks,12379
+27-09-2026,South,Snacks,9778
+28-09-2026,North,SNACKS,10526
+28-09-2026,South,grocery ,6826
+29-09-2026,North,grocery ,7208
+29-09-2026,South,Snacks,8381
+30-09-2026,North,grocery ,7423
+30-09-2026,South,grocery ,6883
+01-10-2026,North,Snacks,10848
+01-10-2026,South,Grocery,10319
+02-10-2026,North,Dairy,14726
+02-10-2026,South,grocery ,9091
+03-10-2026,North,Dairy,15505
+03-10-2026,South,Snacks,13034
+04-10-2026,North,Snacks,15579
+04-10-2026,South,Dairy,14455
+05-10-2026,North,Dairy,10973
+05-10-2026,South,grocery ,10498
+06-10-2026,North,SNACKS,10283
+06-10-2026,South,SNACKS,9603
+07-10-2026,North,grocery ,13858
+07-10-2026,South,SNACKS,11728
+08-10-2026,North,Dairy,13406
+08-10-2026,South,Dairy,9026
+09-10-2026,North,grocery ,11926
+09-10-2026,South,SNACKS,10735
+10-10-2026,North,grocery ,16139
+10-10-2026,South,Dairy,13327
+11-10-2026,North,Dairy,18315
+11-10-2026,South,Dairy,11855
+12-10-2026,North,Grocery,11806
+12-10-2026,South,Snacks,9440
+13-10-2026,North,Dairy,10714
+13-10-2026,South,Dairy,8200
+14-10-2026,North,grocery ,13384
+14-10-2026,South,Snacks,10439
+15-10-2026,North,grocery ,11726
+15-10-2026,South,Grocery,8615
+16-10-2026,North,Grocery,14418
+16-10-2026,South,Snacks,8807
+17-10-2026,North,SNACKS,13415
+17-10-2026,South,Snacks,11148
+18-10-2026,North,Snacks,14386
+18-10-2026,South,Grocery,13106
+19-10-2026,North,SNACKS,11101
+19-10-2026,South,SNACKS,9965
+20-10-2026,North,Dairy,14883
+20-10-2026,South,Snacks,10231
+21-10-2026,North,Snacks,13232
+21-10-2026,South,grocery ,9096
+22-10-2026,North,Snacks,12094
+22-10-2026,South,SNACKS,10527
+23-10-2026,North,Dairy,12096
+23-10-2026,South,Grocery,11270
+24-10-2026,North,SNACKS,15397
+24-10-2026,South,Snacks,14386
+25-10-2026,North,SNACKS,14630
+25-10-2026,South,SNACKS,12468
+26-10-2026,North,Snacks,13266
+26-10-2026,South,Dairy,9150
+27-10-2026,North,SNACKS,14680
+27-10-2026,South,grocery ,11462
+28-10-2026,North,grocery ,15010
+28-10-2026,South,SNACKS,10760
+29-10-2026,North,SNACKS,13923
+29-10-2026,South,Snacks,9724
+30-10-2026,North,Snacks,11291
+30-10-2026,South,Dairy,10368
+31-10-2026,North,Snacks,14224
+31-10-2026,South,grocery ,12671
